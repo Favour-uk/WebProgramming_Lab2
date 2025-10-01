@@ -1,0 +1,20 @@
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+
+  <display-name>Web_Lab2Main Application</display-name>
+
+  <!-- Defines the servlet by name and its full Java class path -->
+  <servlet>
+    <servlet-name>ControllerServlet</servlet-name>
+    <servlet-class>org.favour.weblab2main.controller.ControllerServlet</servlet-class>
+  </servlet>
+
+  <!-- Maps the servlet name to the URL pattern /controller -->
+  <servlet-mapping>
+    <servlet-name>ControllerServlet</servlet-name>
+    <url-pattern>/controller</url-pattern>
+  </servlet-mapping>
+
+</web-app>
